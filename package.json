@@ -1,0 +1,10 @@
+{
+  "name": "sj-express",
+  "version": "1.0.0",
+  "description": "SJ EXPRESS: pickup, delivery and errand ordering site for Makurdi, Benue State. Orders are sent through WhatsApp.",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "npx --yes serve ."
+  }
+}

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SJ EXPRESS">
+<meta name="theme-color" content="#0b2650">
+<meta name="description" content="SJ EXPRESS: pickup, delivery and errand services in Makurdi, Benue State. Convenience, Delivered.">
+<title>SJ EXPRESS – Convenience, Delivered.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="appbar">
+  <button type="button" class="menubtn" id="menuBtn" aria-label="Open menu">☰</button>
+  <span class="appbrand">SJ <span>EXPRESS</span></span>
+</div>
+
+
+<header class="banner" id="homeHead">
+  <div class="wrap">
+    <div class="logo"><img src="logo-light.png" alt="SJ EXPRESS logo – Swift &amp; Sure Delivery" width="340" height="262"></div>
+    <p class="greet"><strong id="greet">Hello!</strong> What would you like us to do today?</p>
+    <h1>Convenience, <em>Delivered.</em></h1>
+    <p>You focus on your day. We'll take care of the movement.</p>
+  </div>
+</header>
+
+<main>
+  <div id="homeView">
+    <div class="wrap">
+      <div class="hcards">
+        <a class="hcard h1c" href="#delivery"><span class="hi" data-icon="box"></span><strong>Delivery</strong><small>Send packages fast &amp; safely</small></a>
+        <a class="hcard h2c" href="#errand"><span class="hi" data-icon="clip"></span><strong>Errands</strong><small>Let us handle your tasks</small></a>
+        <a class="hcard h3c" href="#market"><span class="hi" data-icon="cart"></span><strong>Marketplace</strong><small>Coming soon</small></a>
+      </div>
+      <p class="loc"><span class="li" data-icon="pin"></span>Makurdi, Benue State</p>
+      <p style="margin:6px 0 0"><a class="how" href="#how" style="padding-left:0">How it works</a></p>
+    </div>
+  </div>
+
+  <div id="howView" hidden>
+    <div class="wrap" style="padding-top:24px"><a class="back2" href="#home">← Back</a></div>
+
+  <section>
+    <div class="wrap">
+      <h2>What we do</h2>
+      <p class="lead">More than just delivery. We move things and run errands for you.</p>
+      <div class="do">
+        <div><h3>Pickup</h3><p>We collect your items from wherever they are.</p></div>
+        <div><h3>Delivery</h3><p>We bring them to the person or place you choose.</p></div>
+        <div><h3>Errands</h3><p>Can't leave campus or too busy? We run it for you.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="lead">Three simple steps.</p>
+      <ol>
+        <li><div><strong>Tell us what you need</strong><span>Fill in the short form below.</span></div></li>
+        <li><div><strong>Send it on WhatsApp</strong><span>One tap and your details are ready to send to us.</span></div></li>
+        <li><div><strong>We take care of it</strong><span>We chat with you to confirm, then we get moving.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+      <div class="wrap" style="padding-bottom:44px"><a class="btn" href="#order">Order now</a></div>
+  </div>
+
+  <div id="marketView" hidden>
+    <div class="screenhead"><h2>Marketplace</h2><p>Coming soon</p></div>
+    <div class="wrap pull">
+      <div class="panel">
+        <h3>What we’re building</h3>
+        <p class="lead" style="margin:0">A place where vendors and buyers meet, and we take care of the delivery. It is not open yet, so there is nothing to buy for now.</p>
+      </div>
+      <div class="panel">
+        <h3>Are you a vendor?</h3>
+        <p class="lead">Tell us what you sell, and we’ll let you know when the marketplace opens.</p>
+        <a class="btn" href="https://wa.me/2349015808283?text=Hello%20SJ%20EXPRESS%2C%20I%20sell%20products%20and%20I%20would%20like%20to%20know%20about%20the%20marketplace." target="_blank" rel="noopener">Tell us on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="doneView" hidden>
+    <div class="wrap center">
+      <h2>Thank you!</h2>
+      <p class="lead">Your order is ready in WhatsApp. Tap send there, and we'll confirm your price and details with you.</p>
+      <a class="btn" href="#home">Back to home</a>
+      <p class="lead" style="margin-top:22px">We don’t save orders on this site yet. Your order reaches us when you tap send in WhatsApp.</p>
+      <p class="lead">If WhatsApp did not open, <a id="doneLink" href="https://wa.me/2349015808283" target="_blank" rel="noopener" style="color:var(--orange);font-weight:600">tap here</a>.</p>
+    </div>
+  </div>
+
+  <div id="helpView" hidden>
+    <div class="wrap" style="padding-top:28px;padding-bottom:30px">
+      <h2>Help</h2>
+      <p class="lead">Questions about an order or our services? Chat with us on WhatsApp.</p>
+      <a class="btn" href="https://wa.me/2349015808283" target="_blank" rel="noopener">Chat with us on WhatsApp</a>
+      <p style="margin:16px 0 0">WhatsApp: 09015808283<br>Makurdi, Benue State</p>
+      <p style="margin:20px 0 0"><a class="how" href="#how" style="padding-left:0">How it works</a></p>
+      <p class="soonnote">Coming soon: customer accounts, order history and automatic tracking.</p>
+    </div>
+  </div>
+
+  <div id="orderView" hidden>
+    <div class="screenhead"><h2 id="screenTitle">Delivery</h2><p id="screenSub">Fast. Safe. Reliable.</p></div>
+    <div class="wrap pull">
+      <div class="progress" aria-label="Order progress">
+        <div class="pstep" data-step="1"><span class="dot">1</span><span>Type</span></div>
+        <div class="pstep" data-step="2"><span class="dot">2</span><span>Locations</span></div>
+        <div class="pstep" data-step="3"><span class="dot">3</span><span>Details</span></div>
+        <div class="pstep" data-step="4"><span class="dot">4</span><span>Review</span></div>
+      </div>
+      <p class="sr" id="stepNow" aria-live="polite"></p>
+
+      <div id="formArea">
+        <div id="st1">
+          <div class="panel" id="typePanel">
+            <label for="typeSel" id="typeLabel">What are we moving?</label>
+            <select id="typeSel"></select>
+          </div>
+          <div id="etilesWrap" hidden>
+            <h3 class="tileh">What kind of errand?</h3>
+            <div class="etiles" id="etiles"></div>
+            <a class="else" href="https://wa.me/2349015808283" target="_blank" rel="noopener">Need something else? Tell us and we’ll help</a>
+          </div>
+          <p class="err" id="err1" role="alert"></p>
+          <div class="navrow"><button type="button" class="btn" id="next1" data-go="next">Next</button></div>
+        </div>
+
+        <div id="st2" hidden>
+          <fieldset class="panel choice" id="choiceBox" hidden>
+            <legend id="choiceLegend"></legend>
+            <label class="radio"><input type="radio" name="prov" value="A"><span id="choiceA"></span></label>
+            <label class="radio"><input type="radio" name="prov" value="B"><span id="choiceB"></span></label>
+          </fieldset>
+          <p class="note" id="introBox" hidden></p>
+          <div class="panel" id="panelPick">
+            <h3 id="pickH"></h3>
+            <div id="w_vendor"><label for="vendor" id="lbl_vendor"></label><input id="vendor" type="text" autocomplete="off"></div>
+            <div id="w_lcontact"><label for="lcontact" id="lbl_lcontact"></label><input id="lcontact" type="tel" autocomplete="off"></div>
+            <div id="w_fromZone"><label for="fromZone" id="lbl_fromZone"></label><select id="fromZone"></select></div>
+            <div id="w_fromAddr"><label for="fromAddr" id="lbl_fromAddr"></label><input id="fromAddr" type="text" autocomplete="off"></div>
+          </div>
+          <div class="panel" id="panelDrop">
+            <h3 id="dropH"></h3>
+            <div id="w_toZone"><label for="toZone" id="lbl_toZone"></label><select id="toZone"></select></div>
+            <div id="w_toAddr"><label for="toAddr" id="lbl_toAddr"></label><input id="toAddr" type="text" autocomplete="off"></div>
+          </div>
+          <div class="panel" id="panelPairs" hidden>
+            <h3>Laundry size</h3>
+            <div id="w_pairs"><label for="pairs" id="lbl_pairs"></label><input id="pairs" type="number" autocomplete="off" min="1" max="100" inputmode="numeric"></div>
+          </div>
+          <p class="fee" id="fee3" hidden></p>
+          <p class="err" id="err2" role="alert"></p>
+          <div class="navrow"><button type="button" class="btn ghost" data-go="back">Back</button><button type="button" class="btn" data-go="next">Next</button></div>
+        </div>
+
+        <div id="st3" hidden>
+          <div class="panel">
+            <h3>Details</h3>
+            <div id="w_task"><label for="task" id="lbl_task"></label><textarea id="task"></textarea></div>
+            <div id="w_wash"><label for="wash" id="lbl_wash"></label><textarea id="wash"></textarea></div>
+            <div id="w_occasion"><label for="occasion" id="lbl_occasion"></label><input id="occasion" type="text" autocomplete="off"></div>
+            <div id="w_extra"><label for="extra" id="lbl_extra"></label><textarea id="extra"></textarea></div>
+            <div id="w_name"><label for="name" id="lbl_name"></label><input id="name" type="text" autocomplete="name"></div>
+            <div id="w_phone"><label for="phone" id="lbl_phone"></label><input id="phone" type="tel" autocomplete="tel"></div>
+            <div id="w_rname"><label for="rname" id="lbl_rname"></label><input id="rname" type="text" autocomplete="off"></div>
+            <div id="w_rphone"><label for="rphone" id="lbl_rphone"></label><input id="rphone" type="tel" autocomplete="off"></div>
+            <div id="w_time"><label for="time" id="lbl_time"></label><input id="time" type="text" autocomplete="off"></div>
+            <div id="w_rtime"><label for="rtime" id="lbl_rtime"></label><input id="rtime" type="text" autocomplete="off"></div>
+          </div>
+          <p class="err" id="err3" role="alert"></p>
+          <div class="navrow"><button type="button" class="btn ghost" data-go="back">Back</button><button type="button" class="btn" data-go="next">Review order</button></div>
+        </div>
+
+        <div id="st4" hidden>
+          <div id="review"></div>
+          <p class="fee" id="fee5" hidden></p>
+          <div class="panel" id="policyBox" hidden>
+            <h3>Please note</h3>
+            <div id="policyList" class="policy"></div>
+          </div>
+          <div class="panel">
+            <h3>What happens next</h3>
+            <ol id="nextList"></ol>
+          </div>
+          <p class="note" id="noteText"></p>
+          <a class="btn send" id="sendBtn" href="https://wa.me/2349015808283" target="_blank" rel="noopener">Send order on WhatsApp</a>
+          <div class="navrow"><button type="button" class="btn ghost" data-go="back">Back</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </main>
+
+<footer>
+  <div class="wrap">
+    <a class="btn" id="chatBtn" href="https://wa.me/2349015808283" target="_blank" rel="noopener">Chat with us on WhatsApp</a>
+  </div>
+</footer>
+
+<div class="splash" id="splash"><img id="splashLogo" alt="SJ EXPRESS" width="190"><p>Convenience, <em>Delivered.</em></p></div>
+<div class="scrim" id="scrim"></div>
+<nav class="drawer" id="drawer" aria-label="Menu">
+  <div class="drawerhead">
+    <span class="appbrand">SJ <span>EXPRESS</span></span>
+    <button type="button" class="menubtn" id="closeMenu" aria-label="Close menu">✕</button>
+  </div>
+  <a href="#home"><span class="di" data-icon="home"></span>Home</a>
+  <a href="#delivery"><span class="di" data-icon="box"></span>Delivery</a>
+  <a href="#errand"><span class="di" data-icon="clip"></span>Errands</a>
+  <a href="#market"><span class="di" data-icon="cart"></span>Marketplace <em class="soon">Soon</em></a>
+  <a href="#how"><span class="di" data-icon="info"></span>How it works</a>
+  <a href="#help"><span class="di" data-icon="chat"></span>Help</a>
+  <a class="btn drawerchat" href="https://wa.me/2349015808283" target="_blank" rel="noopener">Need help? Chat with us</a>
+</nav>
+
+<nav class="tabbar" aria-label="Main">
+  <a href="#home" data-tab="home"><span class="ti" data-icon="home"></span>Home</a>
+  <a href="#delivery" data-tab="delivery"><span class="ti" data-icon="box"></span>Delivery</a>
+  <a href="#errand" data-tab="errand"><span class="ti" data-icon="clip"></span>Errands</a>
+  <a href="#market" data-tab="market"><span class="ti" data-icon="cart"></span>Market<em class="soon tabsoon">Soon</em></a>
+  <a href="#help" data-tab="help"><span class="ti" data-icon="chat"></span>Help</a>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
